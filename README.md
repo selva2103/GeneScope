@@ -50,7 +50,22 @@ flowchart LR
 
 ## 🛠️ Tech Stack
 
+- Next.js
+- React
+- Vite
 - TypeScript
+- Tailwind CSS
+- Radix UI / shadcn/ui
+- TanStack Query
+- Express (API server)
+- Drizzle ORM
+- PostgreSQL
+- Zod (validation)
+- Mol* (3D structure viewer)
+- Framer Motion
+- Recharts
+- Lucide icons
+- pnpm workspaces (monorepo)
 - Vercel (hosting)
 
 ## 👤 Author
