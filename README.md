@@ -23,11 +23,11 @@ GeneScope is a bioinformatics research platform that brings everything about a g
 
 ## 🖼️ Screenshots
 
-| Home | Gene Search |
+| screenshot 2026 12 09 011924 | screenshot 2026 12 09 020220 |
 |---|---|
-| ![Home](screenshots/home.png) | ![Gene Search](screenshots/search.png) |
-| **3D Protein Structure** | **Disease Associations** |
-| ![3D Structure](screenshots/structure.png) | ![Disease Associations](screenshots/diseases.png) |
+| ![screenshot 2026 12 09 011924](screenshots/screenshot-2026-12-09-011924.png) | ![screenshot 2026 12 09 020220](screenshots/screenshot-2026-12-09-020220.png) |
+| **screenshot 2026 12 09 020348** | **screenshot 2026 12 09 020418** |
+| ![screenshot 2026 12 09 020348](screenshots/screenshot-2026-12-09-020348.png) | ![screenshot 2026 12 09 020418](screenshots/screenshot-2026-12-09-020418.png) |
 
 ## 🏗️ Architecture
 
